@@ -7,6 +7,7 @@ import ConditionalCom from './Components/ConditionalCom';
 
 function App() {
   const [count, setCount] = useState(100);
+  //counts,set count in set data 
   const increase= () =>{setCount(count+100)};
 
   return (
